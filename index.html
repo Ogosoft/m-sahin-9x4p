@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="referrer" content="no-referrer" />
-  <title>DÜKKÂN ADI - Ödeme Bilgileri</title>
+  <title>Mahmut Şahin Erkek Kuaförü - Ödeme Bilgileri</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -39,7 +39,7 @@
     }
     .shop {
       font-size: 12px;
-      letter-spacing: .08em;
+      letter-spacing: .06em;
       text-transform: uppercase;
       color: var(--accent);
       font-weight: 700;
@@ -99,9 +99,9 @@
 </head>
 <body>
   <div class="card">
-    <div class="shop">DÜKKÂN ADI</div>
+    <div class="shop">Mahmut Şahin Erkek Kuaförü</div>
     <h1>Mahmut Şahin</h1>
-    <p class="hint">Ödeme yapmak için bankanızı seçin ve IBAN'ı kopyalayın.</p>
+    <p class="hint">Ödeme yapmak için IBAN'ı kopyalayın.</p>
 
     <div id="banks"></div>
 
@@ -112,11 +112,12 @@
   </div>
 
   <script>
-    // Müşteriden bilgiler gelince doldur (en fazla 3 veya istediğin kadar ekleyebilirsin)
     const ACCOUNTS = [
-      { label: 'Banka 1', bank: 'Banka adı eklenecek', iban: '' },
-      { label: 'Banka 2', bank: 'Banka adı eklenecek', iban: '' },
-      { label: 'Banka 3', bank: 'Banka adı eklenecek', iban: '' }
+      {
+        label: 'Ödeme Hesabı',
+        bank: 'Garanti Bankası',
+        iban: 'TR21 0006 2001 1920 0006 6398 53'
+      }
     ];
 
     const container = document.getElementById('banks');
